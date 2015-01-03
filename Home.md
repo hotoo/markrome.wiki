@@ -11,3 +11,5 @@
 * [domchristie / to-markdown](https://github.com/domchristie/to-markdown)
   An HTML to Markdown converter written in javascript.
 * [markdown-it](https://github.com/markdown-it/markdown-it)
+* [JavaScript标准Selection操作](http://www.cnblogs.com/rainman/archive/2011/02/27/1966482.html)
+* https://developer.mozilla.org/en/DOM/Selection
